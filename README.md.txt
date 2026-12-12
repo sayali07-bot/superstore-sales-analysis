@@ -45,8 +45,7 @@ superstore-sales-analysis/
 ## How to Use
 Download `excel/Superstore_Analysis.xlsx` and open it in Excel to explore the slicers.
 
-## Open this link to see web dashboard 
-file:///C:/Users/SAYALI/Documents/superstore-sales-analysis/docs/index.html
+
 
 ## Author
-Sayali Dabade | [LinkedIn]https://www.linkedin.com/in/sayali-dabade-138680231/ 
+Sayali Dabade | LinkedIn - https://www.linkedin.com/in/sayali-dabade-138680231/ 
